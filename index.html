@@ -5,7 +5,7 @@
 <title>Mazad Fahs</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="theme-color" content="#FFFFFF">
-<meta name="description" content="مزاد فحص: مزاد سيارات التأجير السابقة، ولكل سيارة ميزان فحص من 200 وتقرير كامل. سجّل رقمك ونبلغك عند الافتتاح.">
+<meta name="description" content="مزاد فحص: مزاد لسيارات شركات التأجير، وكل سيارة لها درجة من 200 في ميزان فحص وتقرير كامل. سجّل رقمك ونبلغك أول ما تفتح المزادات.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FF4C00'/%3E%3Cpath d='M9 22l7-7m-2-4l6 6m-3-9l6 6m-11 1l6 6' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -606,14 +606,14 @@ const GROUPS=[
 'Fire|No visible or detectable signs of fire damage|حريق|لا توجد آثار حريق ظاهرة أو قابلة للكشف',
 'Flood|No visible or detectable signs of flood damage|غرق|لا توجد آثار غرق أو دخول مياه',
 'Engine starts first time|Starts within 2 seconds|تشغيل المحرك|يشتغل خلال ثانيتين',
-'Idle|Steady idle, no shaking|ثبات المحرك والسيارة واقفة|دوران ثابت بدون رجّة',
+'Idle|Steady idle, no shaking|ثبات المحرك على الوقوف|دوران ثابت بدون رجّة',
 'Engine noise|No knocking or rattling|صوت المحرك|بدون طقطقة أو خشخشة',
 'Acceleration|Pulls cleanly, no hesitation|التسارع|سحب سلس بدون تقطيع',
 'Exhaust smoke|No blue or black smoke|دخان العادم|بدون دخان أزرق أو أسود',
-'Gear shifts up|Smooth, no slipping|تبديل الغيارات صعوداً|سلس بدون انزلاق',
-'Gear shifts down|Smooth, no jolt|تبديل الغيارات نزولاً|سلس بدون نتعة',
+'Gear shifts up|Smooth, no slipping|نقلات القير للأعلى|ناعمة بدون تزحيق',
+'Gear shifts down|Smooth, no jolt|نقلات القير للأسفل|ناعمة بدون نتعة',
 'Reverse gear|Engages without clunk|غيار الرجوع|يعشّق بدون صوت',
-'Clutch*|No slip on a hill start|الكلتش|لا ينزلق عند الطلوع من مرتفع',
+'Clutch*|No slip on a hill start|الكلتش|لا يزحّق عند الانطلاق في طلعة',
 '4x4 system*|Engages in all modes|نظام الدفع الرباعي|يعمل في كل الأوضاع',
 'Brake pedal feel|Firm, no sinking|دعسة الفرامل|ثابتة ولا تهبط',
 'Braking straight|No pull to either side|استقامة الفرملة|لا تسحب السيارة لأي جهة',
@@ -629,10 +629,10 @@ const GROUPS=[
 'Temperature gauge|Stays mid-scale|مؤشر الحرارة|يثبت في المنتصف',
 'Engine warning light|Stays off on the drive|لمبة المحرك|مطفأة طوال التجربة',
 'Air-con in traffic|Stays cold at idle|المكيف في الزحام|يبقى بارداً والسيارة واقفة',
-'Parking sensors*|Beep at the right distance|حساسات الاصطفاف|تنبّه على المسافة الصحيحة',
+'Parking sensors*|Beep at the right distance|حساسات الركن|تنبّه على المسافة الصحيحة',
 'Driver aids*|Warn when they should|أنظمة مساعدة السائق|تنبّه وقت الحاجة',
 'Engine computer scan|No stored fault codes|فحص الكمبيوتر|لا توجد أكواد أعطال مخزّنة']},
- {k:'out',n:{en:'Exterior',ar:'الهيكل الخارجي'},ex:{en:'Panels, paint, glass, lights, mirrors, rims and tyres',ar:'البدي والصبغ والزجاج والأنوار والمرايات والجنوط والإطارات'},items:[
+ {k:'out',n:{en:'Exterior',ar:'الهيكل الخارجي'},ex:{en:'Panels, paint, glass, lights, mirrors, rims and tyres',ar:'البودي والصبغ والزجاج والأنوار والمرايات والجنوط والإطارات'},items:[
 'Front bumper|No dents over 2 cm, no cracks|الصدام الأمامي|بدون طعجات أكبر من 2 سم وبدون شروخ',
 'Rear bumper|No dents over 2 cm, no cracks|الصدام الخلفي|بدون طعجات أكبر من 2 سم وبدون شروخ',
 'Bonnet|No dents, original paint|الكبوت|بدون طعجات وبصبغ الوكالة',
@@ -649,13 +649,13 @@ const GROUPS=[
 'Left sill|No dents or rust|العتبة اليسرى|بدون طعجات أو صدأ',
 'Right sill|No dents or rust|العتبة اليمنى|بدون طعجات أو صدأ',
 'Paint thickness|Original paint, under 160 microns|سماكة الصبغ|صبغ الوكالة، أقل من 160 ميكرون',
-'Panel gaps|Even gaps all round|فراغات البدي|متساوية من كل الجهات',
-'Body rust|No rust on the body|صدأ البدي|لا يوجد صدأ على البدي',
+'Panel gaps|Even gaps all round|فراغات البودي|متساوية من كل الجهات',
+'Body rust|No rust on the body|صدأ البودي|لا يوجد صدأ على البودي',
 'Windscreen|No cracks in the driver’s view|الزجاج الأمامي|بدون شروخ في مجال رؤية السائق',
 'Rear glass|No cracks, heater lines work|الزجاج الخلفي|بدون شروخ وخطوط التسخين تعمل',
 'Side windows|No cracks or chips|الزجاج الجانبي|بدون شروخ أو نقر',
-'Headlights|Clear lenses, both beams work|الأنوار الأمامية|عدسات صافية والنور العالي والواطي يعملان',
-'Fog lights*|Both work|أنوار الضباب|يعملان',
+'Headlights|Clear lenses, both beams work|الأنوار الأمامية|عدسات صافية والنور العالي والواطي تعمل',
+'Fog lights*|Both work|أنوار الضباب|تعمل',
 'Indicators|All four work|الإشارات|الأربع تعمل',
 'Tail and brake lights|All work, no cracks|الأنوار الخلفية وأنوار الفرامل|تعمل كلها بدون شروخ',
 'Number plate lights|Both work|إضاءة اللوحة|تعمل',
@@ -669,7 +669,7 @@ const GROUPS=[
 'Rear rims|No cracks or bends|الجنوط الخلفية|بدون شروخ أو اعوجاج',
 'Spare tyre*|Present and usable|الإطار الاحتياطي|موجود وصالح',
 'Jack and tools|Present and usable|الرافعة والعدّة|موجودة وصالحة',
-'Sunroof*|Opens, closes and seals|فتحة السقف|تفتح وتقفل وتُحكم',
+'Sunroof*|Opens, closes and seals|فتحة السقف|تفتح وتقفل وما تهرّب',
 'Roof rails*|Firmly mounted|قضبان السقف|مثبّتة بإحكام',
 'Bed and tailgate*|No dents, tailgate latches|الحوض والباب الخلفي|بدون طعجات والقفل يعمل',
 'Badges and trims|All present, firmly fixed|الشعارات والحليات|كاملة ومثبّتة',
@@ -680,20 +680,20 @@ const GROUPS=[
 'Right A-pillar|No dents, original paint|العمود الأمامي الأيمن|بدون طعجات وبصبغ الوكالة',
 'Left B-pillar|No dents, original paint|العمود الأوسط الأيسر|بدون طعجات وبصبغ الوكالة',
 'Right B-pillar|No dents, original paint|العمود الأوسط الأيمن|بدون طعجات وبصبغ الوكالة',
-'Front left tyre wall|No cuts or bulges|جدار الإطار الأمامي الأيسر|بدون قطوع أو انتفاخ',
-'Front right tyre wall|No cuts or bulges|جدار الإطار الأمامي الأيمن|بدون قطوع أو انتفاخ',
-'Rear left tyre wall|No cuts or bulges|جدار الإطار الخلفي الأيسر|بدون قطوع أو انتفاخ',
-'Rear right tyre wall|No cuts or bulges|جدار الإطار الخلفي الأيمن|بدون قطوع أو انتفاخ',
+'Front left tyre wall|No cuts or bulges|جنب الإطار الأمامي الأيسر|بدون قطوع أو انتفاخ',
+'Front right tyre wall|No cuts or bulges|جنب الإطار الأمامي الأيمن|بدون قطوع أو انتفاخ',
+'Rear left tyre wall|No cuts or bulges|جنب الإطار الخلفي الأيسر|بدون قطوع أو انتفاخ',
+'Rear right tyre wall|No cuts or bulges|جنب الإطار الخلفي الأيمن|بدون قطوع أو انتفاخ',
 'Wheel nuts|All present and tight|صواميل العجلات|كاملة ومشدودة',
 'Washer jets|Spray evenly|بخاخات الزجاج|ترش بالتساوي',
 'Rear wiper*|Works and clears the glass|المسّاحة الخلفية|تعمل وتنظّف الزجاج',
 'Mud flaps*|Present, firmly fixed|واقيات الطين|موجودة ومثبّتة',
-'Tow hitch*|Firmly mounted|وصلة السحب|مثبّتة بإحكام',
+'Tow hitch*|Firmly mounted|شنكل السحب|مثبّتة بإحكام',
 'Trim strips|No peeling or gaps|الحليات الجانبية|بدون تقشّر أو فراغات',
 'Window rubbers|No cracks|ربلات الزجاج|بدون تشققات',
-'Paint chips|None through to the metal|نقر الصبغ|لا شيء يصل إلى الحديد',
-'Scratches|None through to the primer|الخدوش|لا شيء يصل إلى الأساس']},
- {k:'in',n:{en:'Interior',ar:'المقصورة الداخلية'},ex:{en:'Air-con, screen, seats, belts, airbags and controls',ar:'المكيف والشاشة والمقاعد والأحزمة والوسائد الهوائية وأزرار التحكم'},items:[
+'Paint chips|None through to the metal|نقر الصبغ|ما فيه نقرة واصلة للحديد',
+'Scratches|None through to the primer|الخدوش|ما فيه خدش واصل للأساس']},
+ {k:'in',n:{en:'Interior',ar:'داخل السيارة'},ex:{en:'Air-con, screen, seats, belts, airbags and controls',ar:'المكيف والشاشة والمقاعد والأحزمة والوسائد الهوائية وأزرار التحكم'},items:[
 'Air-con cooling|Vent air under 8°C on a hot day|تبريد المكيف|هواء الفتحات أقل من 8°م في يوم حار',
 'Air-con fan|All speeds work|مروحة المكيف|كل السرعات تعمل',
 'Heater|Blows warm air|التدفئة|تعطي هواء دافئاً',
@@ -703,12 +703,12 @@ const GROUPS=[
 'Odometer|Lights up and counts|عداد المسافة|يضيء ويعدّ',
 'Screen and radio|Turns on, no dead pixels|الشاشة والراديو|تشتغل بدون بكسلات ميتة',
 'Speakers|All speakers work|السماعات|كلها تعمل',
-'Bluetooth|Pairs with a phone|البلوتوث|يقترن بالجوال',
+'Bluetooth|Pairs with a phone|البلوتوث|يتصل بالجوال',
 'USB ports|Charge a phone|منافذ USB|تشحن الجوال',
 'Reverse camera*|Clear picture, guidelines work|كاميرا الرجوع|صورة واضحة وخطوط الإرشاد تعمل',
-'Power windows|All four move fully|النوافذ الكهربائية|الأربع تفتح وتقفل كاملاً',
-'Central locking|All doors lock together|القفل المركزي|كل الأبواب تقفل معاً',
-'Remote keys|Two keys, both work|المفاتيح|مفتاحان وكلاهما يعمل',
+'Power windows|All four move fully|النوافذ الكهربائية|الأربع تنزل وتطلع للآخر',
+'Central locking|All doors lock together|القفل المركزي|كل الأبواب تقفل مع بعض',
+'Remote keys|Two keys, both work|المفاتيح|مفتاحين وكل واحد يعمل',
 'Seat adjusters|All adjusters work|تعديل المقاعد|كل الحركات تعمل',
 'Front seat upholstery|No tears or burns|فرش المقاعد الأمامية|بدون تمزق أو حروق',
 'Rear seat upholstery|No tears or burns|فرش المقاعد الخلفية|بدون تمزق أو حروق',
@@ -721,18 +721,18 @@ const GROUPS=[
 'Door trims|No cracks or loose panels|فرش الأبواب|بدون شروخ أو قطع مرتخية',
 'Steering wheel controls|All buttons work|أزرار المقود|كلها تعمل',
 'Steering adjust|Tilt and reach lock firmly|تعديل المقود|يثبت بإحكام في كل وضع',
-'Horn|Works|المنبّه|يعمل',
+'Horn|Works|البوري|يعمل',
 'Wiper and washer controls|All speeds and spray work|ذراع المسّاحات والبخاخ|كل السرعات والرش تعمل',
 'Light and indicator stalks|All positions work|ذراع الأنوار والإشارات|كل الأوضاع تعمل',
 'Interior lights|All work|الإضاءة الداخلية|تعمل كلها',
 'Rear-view mirror|Firm, dimming works|المراية الداخلية|ثابتة والتعتيم يعمل',
 'Heated seats*|Warm up within 2 minutes|تدفئة المقاعد|تسخن خلال دقيقتين',
 'Bonnet release|Opens cleanly|فتّاحة الكبوت|تفتح بسلاسة',
-'Cabin smell|No smoke or damp smell|رائحة المقصورة|بدون رائحة دخان أو رطوبة']},
+'Cabin smell|No smoke or damp smell|الرائحة داخل السيارة|بدون رائحة دخان أو رطوبة']},
  {k:'under',n:{en:'Underbody and under the hood',ar:'أسفل السيارة وتحت الكبوت'},ex:{en:'Fluids, battery, brakes, suspension, tyre tread and frame',ar:'الزيوت والبطارية والفرامل والتعليق ونقشة الإطارات والشاصي'},items:[
 'Engine oil level|Between the marks|مستوى زيت المحرك|بين العلامتين',
-'Engine oil condition|Clean, not sludgy|حالة زيت المحرك|نظيف وغير متكتّل',
-'Engine oil leaks|No fresh oil on the block|تهريب زيت المحرك|لا يوجد زيت جديد على المحرك',
+'Engine oil condition|Clean, not sludgy|حالة زيت المحرك|نظيف بدون ترسّبات',
+'Engine oil leaks|No fresh oil on the block|تهريب زيت المحرك|بدون آثار تهريب جديدة على المحرك',
 'Coolant level|Between the marks|مستوى سائل التبريد|بين العلامتين',
 'Coolant condition|No oil mixed in|حالة سائل التبريد|غير مختلط بزيت',
 'Radiator|No cracks or leaks|الرديتر|بدون شروخ أو تهريب',
@@ -741,9 +741,9 @@ const GROUPS=[
 'Brake fluid|Correct level, clear colour|زيت الفرامل|المستوى صحيح واللون صافٍ',
 'Power steering fluid*|Correct level, no leaks|زيت المقود|المستوى صحيح بدون تهريب',
 'Gearbox fluid|Correct level, not burnt|زيت القير|المستوى صحيح وغير محروق',
-'Gearbox leaks|No fresh fluid on the casing|تهريب القير|لا يوجد زيت جديد على القير',
+'Gearbox leaks|No fresh fluid on the casing|تهريب القير|بدون آثار تهريب جديدة على القير',
 'Battery age|No more than 2 years old|عمر البطارية|لا يزيد عن سنتين',
-'Battery health|Above 70%|صحة البطارية|أعلى من 70%',
+'Battery health|Above 70%|حالة البطارية|أعلى من 70%',
 'Charging voltage|13.8 to 14.6 V while running|جهد الشحن|من 13.8 إلى 14.6 فولت والمحرك يعمل',
 'Air filter|Clean enough to reuse|فلتر الهواء|نظيف وصالح للاستخدام',
 'Spark plugs and coils|No misfire codes|البواجي والكويلات|لا توجد أكواد تفتفة',
@@ -751,10 +751,10 @@ const GROUPS=[
 'Front brake pads|Thicker than 3 mm|فحمات الفرامل الأمامية|أسمك من 3 ملم',
 'Rear brake pads|Thicker than 3 mm|فحمات الفرامل الخلفية|أسمك من 3 ملم',
 'Brake discs|No deep scoring|أقراص الفرامل|بدون تحزيز عميق',
-'Brake lines|No leaks or rust through|ليّات الفرامل|بدون تهريب أو صدأ نافذ',
+'Brake lines|No leaks or rust through|ليّات الفرامل|بدون تهريب أو صدأ عميق',
 'Shock absorbers|No leaks|المساعدات|بدون تهريب',
 'Springs|No cracks or sagging|اليايات|بدون كسر أو هبوط',
-'Control arms and bushes|No splits or play|المقصّات والجلد|بدون تشقق أو خلوص',
+'Control arms and bushes|No splits or play|المقصّات وجلودها|بدون تشقق أو خلوص',
 'Steering rack|No play or leaks|علبة المقود|بدون خلوص أو تهريب',
 'Tie rod ends|No play|أطراف المقود|بدون خلوص',
 'CV boots|No splits or grease spray|جلد العكوس|بدون تشقق أو تسريب شحم',
@@ -775,13 +775,13 @@ const TIERS={
  g1:{n:{ar:'لصاحب الخبرة',en:'For experts'},r:'0–69',f:{ar:'تناسب من يعرف السيارات أو عنده ورشة',en:'For people who know cars or run a workshop'},m:{ar:'تناسب من يعرف السيارات أو عنده ورشة',en:'For people who know cars or run a workshop'}}
 };
 const FAM=[
- {k:'liv',x:30,n:{ar:'عاشت وين',en:'Where it lived'},d:{ar:'حر، رطوبة، غبار، ساحل، ووين كانت توقف',en:'Heat, humidity, dust, coast, and where it parked'},f:[['مدينة العمر','Home climate',10,'r'],['المظلة','Shade or sun',8,'s'],['الغبار والرمل','Dust and sand',6,'m'],['السيول','Flash floods',6,'mr']]},
- {k:'heat',x:30,n:{ar:'صمدت بالحر',en:'Heat and air-con'},d:{ar:'المكيف في فحص الحر، التبريد، البطارية، أثر الشمس',en:'Air-con heat test, cooling, battery, sun wear'},f:[['المكيف','Air-con',10,'m'],['التبريد','Cooling system',7,'m'],['البطارية','Battery',4,'m'],['الشمس','Sun wear',5,'m'],['الكفرات والربلات','Tyres and rubber seals',4,'m']]},
+ {k:'liv',x:30,n:{ar:'عاشت وين',en:'Where it lived'},d:{ar:'حر، رطوبة، غبار، ساحل، ووين كانت توقف',en:'Heat, humidity, dust, coast, and where it parked'},f:[['جو مدينتها','Home climate',10,'r'],['المظلة','Shade or sun',8,'s'],['الغبار والرمل','Dust and sand',6,'m'],['السيول','Flash floods',6,'mr']]},
+ {k:'heat',x:30,n:{ar:'صمدت بالحر',en:'Heat and air-con'},d:{ar:'المكيف في فحص الحر، التبريد، البطارية، أثر الشمس',en:'Air-con heat test, cooling, battery, sun wear'},f:[['المكيف','Air-con',10,'m'],['التبريد','Cooling system',7,'m'],['البطارية','Battery',4,'m'],['الشمس','Sun wear',5,'m'],['الإطارات والربلات','Tyres and rubber seals',4,'m']]},
  {k:'trip',x:30,n:{ar:'مشاويرها',en:'Trips'},d:{ar:'كم مشت بالسنة، خط ولا زحمة، البر، والحمولة',en:'Kilometres a year, highway or traffic, desert trips, loads'},f:[['الممشى بالسنة','Kilometres a year',12,'r'],['خط ولا زحمة','Highway or city traffic',5,'s'],['البر','Desert trips',6,'m'],['الحمولة والسحب','Loads and towing',3,'m'],['ساعات التشغيل','Engine hours',4,'m']]},
  {k:'drv',x:25,n:{ar:'مين ساقها',en:'Who drove it'},d:{ar:'تأجير يومي ولا شركة، كم سوّاق، وسياسة الأسطول',en:'Daily rental or company car, how many drivers, fleet policy'},f:[['نوع الاستخدام','Type of use',11,'r'],['عدد السوّاقين','Number of drivers',6,'r'],['سياسة الأسطول','Fleet policy',5,'r'],['الداخلية','Interior wear',3,'m']]},
  {k:'rec',x:35,n:{ar:'سجلّها',en:'Records'},d:{ar:'الصيانة، الحوادث، الفحص الدوري، وتطابق العدّاد',en:'Servicing, accidents, periodic inspection and odometer match'},f:[['سجل الصيانة','Service history',12,'r'],['الحوادث','Accident history',10,'r'],['الفحص الدوري والملكية','Periodic inspection and ownership',5,'r'],['تطابق العدّاد','Odometer match',5,'rm'],['الاستدعاءات','Recalls',3,'r']]},
  {k:'org',x:15,n:{ar:'أصلها',en:'Origin'},d:{ar:'خليجي ولا وارد، بيع الوكالة، التعديلات، والمفاتيح',en:'GCC or imported, dealer sale, modifications and keys'},f:[['خليجي ولا وارد','GCC or imported spec',8,'m'],['بيع الوكالة','Sold by the dealer',3,'r'],['التظليل والتعديلات','Tint and modifications',2,'m'],['المفاتيح والأغراض','Keys and extras',2,'m']]},
- {k:'insp',x:35,n:{ar:'فحصنا اليوم',en:'Our inspection'},d:{ar:'160 نقطة: البودي، الشاصي، المكينة، الكهرباء، الطريق',en:'160 points: body, chassis, engine, electrics, road'},f:[['البودي والرش','Body and paint',10,'m'],['الشاصي','Chassis',8,'m'],['المكينة والقير','Engine and gearbox',10,'m'],['الكمبيوتر والكهرباء','Computer and electrics',4,'m'],['تجربة الطريق','Road test',3,'m']]}
+ {k:'insp',x:35,n:{ar:'فحصنا اليوم',en:'Our inspection'},d:{ar:'160 نقطة: البودي، الشاصي، المحرك، الكهرباء، تجربة الطريق',en:'160 points: body, chassis, engine, electrics, road'},f:[['البودي والرش','Body and paint',10,'m'],['الشاصي','Chassis',8,'m'],['المحرك والقير','Engine and gearbox',10,'m'],['الكمبيوتر والكهرباء','Computer and electrics',4,'m'],['تجربة الطريق','Road test',3,'m']]}
 ];
 const CAP={
  flood:{v:129,n:{ar:'غرق أو ضرر في الشاصي',en:'Flood or chassis damage'}},
@@ -962,7 +962,7 @@ function losses(c){const a=FAM.map(f=>({f,l:f.x-c.fam[f.k]})).filter(o=>o.l>0).s
 const tScale=()=>`<div class="ts" aria-hidden="true"><div class="ts-b">${[['g1',70],['g2',30],['g3',30],['g4',30],['g5',41]].map(([k,w])=>`<i class="${k}" style="flex:${w}"></i>`).join('')}</div><div class="ts-t">${[0,70,100,130,160,200].map(v=>`<span style="inset-inline-start:${v/2}%">${v}</span>`).join('')}</div></div>`;
 
 /* ---------- shell ---------- */
-const NAV=()=>[['home',x('اشتري','Buy')],['sell',x('بيع','Sell')],['scoring',x('سياسة فحوصاتنا','Our inspection policy')],['contact',x('تواصل معنا','Contact us')]];
+const NAV=()=>[['home',x('شراء','Buy')],['sell',x('بيع','Sell')],['scoring',x('سياسة فحوصاتنا','Our inspection policy')],['contact',x('تواصل معنا','Contact us')]];
 const brand=()=>x('مزاد فحص','Mazad Fahs');
 function hdr(){const k=S.route.k,on=k==='car'||k==='report'?'home':k,me=getMe();
  return `<button class="skip" data-act="skip">${x('انتقل إلى المحتوى','Skip to content')}</button><header class="hd"><div class="wrap"><a class="logo" href="#home"><span class="logo-m">${ic('gavel')}</span>${brand()}</a>
@@ -974,7 +974,7 @@ function hdr(){const k=S.route.k,on=k==='car'||k==='report'?'home':k,me=getMe();
 const ftr=()=>`<footer class="ft"><div class="wrap"><a class="logo" href="#home">${brand()}</a><nav aria-label="${x('روابط','Links')}">${NAV().map(([h,n])=>`<a href="#${h}">${n}</a>`).join('')}</nav><small>© <span class="num">2026</span> ${brand()}</small></div></footer>`;
 
 /* ---------- home ---------- */
-const SORTS=()=>[['end',x('الأقرب انتهاءً','Ending soonest')],['lo',x('المزايدة: من الأقل','Bid: low to high')],['hi',x('المزايدة: من الأعلى','Bid: high to low')],['km',x('الأقل ممشى','Lowest mileage')],['year',x('الأحدث موديلاً','Newest model year')],['score',x('الأعلى في الميزان','Highest score')]];
+const SORTS=()=>[['end',x('ينتهي قريباً','Ending soonest')],['lo',x('المزايدة: من الأقل','Bid: low to high')],['hi',x('المزايدة: من الأعلى','Bid: high to low')],['km',x('الأقل ممشى','Lowest mileage')],['year',x('الأحدث موديلاً','Newest model year')],['score',x('الأعلى في الميزان','Highest score')]];
 const uniq=k=>[...new Set(CARS.map(c=>c[k]))].sort();
 const BODIES=(()=>{const m={};CARS.forEach(c=>m[c.body]=(m[c.body]||0)+1);return Object.keys(m).sort((a,b)=>m[b]-m[a])})();
 function filt(){const f=S.f,q=f.q.trim().toLowerCase(),now=Date.now();
@@ -995,7 +995,7 @@ function tbH(){const f=S.f,n=nF(),so=SORTS().find(s=>s[0]===f.sort)||SORTS()[0];
  ${BODIES.slice(0,2).map(b=>`<button class="tbb" data-act="chip" data-c="${esc(b)}" aria-pressed="${f.body===b}">${esc(trA('body',b))}</button>`).join('')}
  ${n||f.q?`<button class="lnk" data-act="clear">${x('مسح الكل','Clear all')}</button>`:''}`}
 function card(c){return `<a class="card" href="#car-${c.id}"><div class="ph"><img loading="lazy" src="photos/t-${c.id}.webp" alt="${esc(title(c))} ${c.year}">${chip(c)}</div>
- <div class="cdl">${ic('clock')}${x('ينتهي خلال','Ends in')} ${cd(c.end)}</div>
+ <div class="cdl">${ic('clock')}${x('ينتهي بعد','Ends in')} ${cd(c.end)}</div>
  <div class="cb"><span class="pl">${x('المزايدة الحالية','Current bid')}</span><div class="price">${sar(c.bid)}</div><span class="buy">${x('اشترِ الآن','Buy now')} ${sar(c.buy)}</span>
  <h3>${esc(title(c))} <span><span class="num">${c.year}</span> · ${esc(c.trim)}</span></h3>
  ${condLine(c)}
@@ -1004,12 +1004,12 @@ function card(c){return `<a class="card" href="#car-${c.id}"><div class="ph"><im
 const hardOK=c=>[0,1,2].every(i=>c.res.road[i]==='p');
 const notesT=c=>c.issues.length?`${nN(c.issues.length)} ${x('في التقرير','in the report')}`:x('بدون ملاحظات','No notes');
 const condLine=c=>`<div class="cond">${hardOK(c)?`<span>${ic('check')}${x('بدون حادث جسيم أو حريق أو غرق','No major accident, fire or flood')}</span>`:''}<span class="n">${notesT(c)}</span></div>`;
-const strip=()=>`<div class="strip"><div><h3>${x('ميزان فحص: درجة من 200 لكل سيارة','Mizan Fahs: a score out of 200 for every car')}</h3><p>${x('يحسب الحر والغبار والمشاوير والسجلات، مع فحصنا','It counts heat, dust, trips and records, plus our inspection')}</p><a class="lnk" href="#scoring">${x('الميزان بالتفصيل','The score in detail')}${ic('chev','flip')}</a></div>${tScale()}</div>`;
+const strip=()=>`<div class="strip"><div><h3>${x('ميزان فحص: درجة من 200 لكل سيارة','Mizan Fahs: a score out of 200 for every car')}</h3><p>${x('يجمع فحصنا مع أثر الحر والغبار والمشاوير والسجلات','It counts heat, dust, trips and records, plus our inspection')}</p><a class="lnk" href="#scoring">${x('الميزان بالتفصيل','The score in detail')}${ic('chev','flip')}</a></div>${tScale()}</div>`;
 function renderRes(){const tb=$('#tb');if(tb)tb.innerHTML=tbH();const el=$('#res');if(!el)return;
  const a=filt(),sh=a.slice(0,S.show),tr=S.mode==='trade';
  let h=`<div class="rhead"><h2>${tr?x('سيارات فيها ملاحظات','Cars with notes'):x('سيارات في المزاد','Cars at auction')}</h2><span>${num(a.length)} ${x('سيارة','cars')}</span></div>`;
  
- if(!a.length)h+=`<div class="empty"><h3>${x('ما لقينا سيارات بهذه الفلاتر','No cars match these filters')}</h3><p>${x('جرّب توسيع السعر أو المدينة، أو امسح الفلاتر وشوف كل السيارات','Try a wider price or city, or clear the filters to see every car')}</p><button class="btn" data-act="clear">${x('مسح الكل','Clear all')}</button></div>`;
+ if(!a.length)h+=`<div class="empty"><h3>${x('ما لقينا سيارات بهذه الفلاتر','No cars match these filters')}</h3><p>${x('جرّب توسّع نطاق السعر أو تغيّر المدينة، أو امسح الفلاتر وشوف كل السيارات','Try a wider price or city, or clear the filters to see every car')}</p><button class="btn" data-act="clear">${x('مسح الكل','Clear all')}</button></div>`;
  else{h+=`<div class="grid">${sh.map((c,i)=>card(c)+(i===5&&sh.length>6?strip():'')).join('')}</div>`;
   if(a.length>12)h+=`<div class="morew"><span>${x('معروض','Showing')} ${num(sh.length)} ${x('من','of')} ${num(a.length)}</span>${a.length>sh.length?`<button class="btn" data-act="more">${x('اعرض المزيد','Show more')}</button>`:''}</div>`}
  h+=`<div class="find"><div><h3>${x('ما لقيت السيارة اللي تبيها؟','Can’t find the car you want?')}</h3><p>${x('قل لنا وش تدور عليه ونبلغك لما تنعرض','Tell us what you are after and we will tell you when it is listed')}</p></div><button class="btn" data-act="reg" data-a="find">${x('نبّهني','Notify me')}</button></div>`;
@@ -1017,7 +1017,7 @@ function renderRes(){const tb=$('#tb');if(tb)tb.innerHTML=tbH();const el=$('#res
 const banner=()=>{const me=getMe();return `<section class="wrap bn" aria-label="${x('مزاد فحص','Mazad Fahs')}"><div class="sl hero"><div class="sl-tx"><h1>${x('نبيع لك <em>بسعر السوق</em>','We sell to you <em>at market price</em>')}</h1>
 <p class="hero-s">${x('وتعرف حالة السيارة قبل ما تزايد','And you know the car’s condition before you bid')}</p>
 <ul class="hero-p">${[x('درجة من 200 لكل سيارة','A score out of 200 for every car'),x('فحص الحادث الجسيم والحريق والغرق','Checked for major accident, fire and flood'),x('كل ملاحظة مكتوبة في التقرير','Every note written in the report')].map(t=>`<li>${ic('check')}${t}</li>`).join('')}</ul>
-<div class="hero-a">${me?`<button class="btn pri" data-act="reg" data-a="find" data-src="hero">${x('نبّهني بسيارة أدوّرها','Alert me about a car')}</button>`:`<button class="btn pri" data-act="reg" data-src="hero">${x('سجّل للمزايدة','Register to bid')}</button>`}<button class="lnk" data-act="go" data-go="howm">${x('كيف نبيع بسعر السوق؟','How do we sell at market price?')}${ic('chev','flip')}</button></div></div>
+<div class="hero-a">${me?`<button class="btn pri" data-act="reg" data-a="find" data-src="hero">${x('نبّهني بالسيارة اللي أبيها','Alert me about a car')}</button>`:`<button class="btn pri" data-act="reg" data-src="hero">${x('سجّل للمزايدة','Register to bid')}</button>`}<button class="lnk" data-act="go" data-go="howm">${x('كيف نبيع بسعر السوق؟','How do we sell at market price?')}${ic('chev','flip')}</button></div></div>
 <div class="sl-ph"><img src="photos/toyota-land-cruiser-2023-1.webp" srcset="photos/toyota-land-cruiser-2023-1-800.webp 800w, photos/toyota-land-cruiser-2023-1.webp 1200w" sizes="(min-width:1000px) 560px, 100vw" alt="" width="1200" height="900" fetchpriority="high" decoding="async"></div></div></section>`};
 function home(){return `${banner()}
  <div class="wrap hsearch"><div class="search">${ic('search')}<input id="q" type="search" enterkeyhint="search" autocomplete="off" value="${esc(S.f.q)}" placeholder="${x('ابحث بالماركة أو الموديل','Search make or model')}" aria-label="${x('ابحث بالماركة أو الموديل','Search make or model')}"></div></div>
@@ -1027,10 +1027,10 @@ function home(){return `${banner()}
  ${condSec()}
  ${painSec()}
  <section class="sec"><div class="wrap"><h2>${x('وش نفحص قبل العرض','What we check before listing')}</h2><p class="lead">${x('السيارات جاية من أساطيل شركات التأجير، ونفحصها كلها بنفس المعيار','The cars come from rental company fleets, and every one is inspected to the same standard')}</p>
- <div class="g3"><div><h3>${x('160 نقطة فحص','160 inspection points')}</h3><p>${x('البودي، الشاصي، المكينة، الكهرباء، وتجربة الطريق','Body, chassis, engine, electrics and a road test')}</p></div>
+ <div class="g3"><div><h3>${x('160 نقطة فحص','160 inspection points')}</h3><p>${x('البودي، الشاصي، المحرك، الكهرباء، وتجربة الطريق','Body, chassis, engine, electrics and a road test')}</p></div>
  <div><h3>${x('حادث جسيم، حريق، غرق','Major accident, fire, flood')}</h3><p>${x('نفحص آثار الحادث الجسيم والحريق والغرق، ونكتبها في التقرير','We check for major accident, fire and flood, and state them in the report')}</p></div>
  <div><h3>${x('كل ملاحظة مكتوبة','Every note written down')}</h3><p>${x('أي ملاحظة نلقاها نكتبها في التقرير قبل العرض','Any note we find goes in the report before listing')}</p></div></div></div></section>
- <section class="sec soft"><div class="wrap ctas"><div class="cta"><h3>${x('ميزان فحص: درجة من 200 لكل سيارة','Mizan Fahs: a score out of 200 for every car')}</h3><p>${x('يحسب الحر والغبار والمشاوير والسجلات، مع فحصنا','It counts heat, dust, trips and records, plus our inspection')}</p><a class="btn" href="#scoring">${x('الميزان بالتفصيل','The score in detail')}</a></div>
+ <section class="sec soft"><div class="wrap ctas"><div class="cta"><h3>${x('ميزان فحص: درجة من 200 لكل سيارة','Mizan Fahs: a score out of 200 for every car')}</h3><p>${x('يجمع فحصنا مع أثر الحر والغبار والمشاوير والسجلات','It counts heat, dust, trips and records, plus our inspection')}</p><a class="btn" href="#scoring">${x('الميزان بالتفصيل','The score in detail')}</a></div>
  <div class="cta"><h3>${x('عندك أسطول تبي تبيعه؟','Have a fleet to sell?')}</h3><p>${x('الفحص والتصوير والعرض علينا','We inspect, photograph and list')}</p><a class="btn" href="#sell">${x('اعرض سياراتك','List your cars')}</a></div></div></section>`}
 
 /* ---------- how we sell at market price, and how to read condition (Suliman call: education, clarity, real bidders) ---------- */
@@ -1045,7 +1045,7 @@ const condSec=()=>`<section class="sec"><div class="wrap"><h2>${x('اقرأ حا
 /* ---------- growth: pain question (radar: top complaints across Saudi auctions) ---------- */
 const PAINS=[['transfer','نقل الملكية ياخذ أسابيع','Ownership transfer takes weeks'],['deposit','العربون يتأخر يرجع','Deposit refunds are slow'],['backout','البائع يتراجع بعد ما أفوز','The seller backs out after I win'],['report','التقرير ما يطابق السيارة','The report does not match the car'],['fees','الرسوم عالية','The fees are high'],['other','شي ثاني','Something else']];
 const painL=k=>{const p=PAINS.find(p=>p[0]===k);return p?x(p[1],p[2]):''};
-const painSec=()=>`<section class="sec pain" style="margin-top:16px"><div class="wrap"><h2>${x('وش أكثر شي يضايقك في مزادات السيارات؟','What bothers you most about car auctions?')}</h2><p class="lead">${x('اختر واحد وسجّل رقمك، نبلغك عند الافتتاح','Pick one and leave your number, we will tell you when auctions open')}</p>
+const painSec=()=>`<section class="sec pain" style="margin-top:16px"><div class="wrap"><h2>${x('وش أكثر شي يضايقك في مزادات السيارات؟','What bothers you most about car auctions?')}</h2><p class="lead">${x('اختر واحد وسجّل رقمك، ونبلغك أول ما تفتح المزادات','Pick one and leave your number, we will tell you when auctions open')}</p>
  <div class="pchips">${PAINS.map(p=>`<button class="pchip" data-act="pain" data-k="${p[0]}">${x(p[1],p[2])}</button>`).join('')}</div></div></section>`;
 
 /* ---------- growth: WhatsApp share with UTM tags, so shared visits are counted in the CRM ---------- */
@@ -1059,7 +1059,7 @@ const shareBtn=(href,label,k)=>`<a class="lnk share" href="${href}" target="_bla
 /* ---------- car page ---------- */
 const onList=c=>{const m=getMe();return !!(m&&Array.isArray(m.cars)&&m.cars.includes(c.id))};
 const condBox=c=>`<div class="condbox"><h2>${x('حالة السيارة باختصار','Condition at a glance')}</h2><ul>${[0,1,2].map(i=>{const it=item('road',i),ok=c.res.road[i]==='p';return `<li>${ic(ok?'check':'info',ok?'ok':'nt')}<span>${it.n}: ${ok?x('ما فيه آثار','no signs'):x('فيها ملاحظة','has a note')}</span></li>`}).join('')}<li>${ic('info','nt')}<span>${notesT(c)}</span></li></ul><p>${L(TIERS[c.tier].m)}</p></div>`;
-const honest=c=>onList(c)?`<div class="honest ok">${ic('check')}<div><b>${x('أنت على قائمة هذه السيارة','You are on the list for this car')}</b>${x('نبلغك عند الافتتاح','We will tell you when auctions open')}</div></div>`:`<div class="honest"><b>${x('المزادات تنطلق قريباً','Auctions are launching soon')}</b>${x('سجّل رقمك ونبلغك عند الافتتاح. بدون أي دفع','Leave your number and we will tell you when auctions open. No payment')}</div>`;
+const honest=c=>onList(c)?`<div class="honest ok">${ic('check')}<div><b>${x('سجّلنا اهتمامك بهذه السيارة','You are on the list for this car')}</b>${x('نبلغك أول ما تفتح المزادات','We will tell you when auctions open')}</div></div>`:`<div class="honest"><b>${x('المزادات تنطلق قريباً','Auctions are launching soon')}</b>${x('سجّل رقمك ونبلغك أول ما تفتح المزادات، بدون ما تدفع شي','Leave your number and we will tell you when auctions open. No payment')}</div>`;
 function carPage(c){const tr=S.mode==='trade',t=esc(title(c));
  const hard=[0,1,2].map(i=>{const it=item('road',i),s=c.res.road[i];return `<li>${ic(s==='p'?'check':'info')}<b>${it.n}</b><span>${s==='p'?it.r:s==='f'?x('فيها ملاحظة، والتفاصيل في التقرير','Has a note, details in the report'):x('لا تنطبق','Not applicable')}</span></li>`}).join('');
  const pScore=`<section class="panel" id="p-score"><div class="panel-h"><h2>${x('ميزان فحص','Mizan Fahs')}</h2><a class="lnk" href="#scoring">${x('كيف تُحسب الدرجة','How the score is worked out')}</a></div>
@@ -1067,14 +1067,14 @@ function carPage(c){const tr=S.mode==='trade',t=esc(title(c));
  <p class="pline">${x('نجحت في','Passed')} <b>${num(c.passed)}</b> ${x('من','of')} <b>${num(c.applicable)}</b> ${x('نقطة تنطبق عليها','points that apply')}</p>
  <h3>${x('الأقسام السبعة','The seven groups')}</h3>${famRows(c)}
  <a class="btn full" href="#report-${c.id}">${x('اعرض التقرير الكامل','See the full report')}</a></section>`;
- const pParts=`<section class="panel" id="p-parts"><div class="panel-h"><h2>${x('أجزاء الفحص','Inspection parts')}</h2></div><div class="parts">${GROUPS.map(g=>{const r=c.res[g.k],f=r.filter(v=>v==='f').length,p=r.filter(v=>v==='p').length,n=r.filter(v=>v==='n').length;
+ const pParts=`<section class="panel" id="p-parts"><div class="panel-h"><h2>${x('بنود الفحص','Inspection parts')}</h2></div><div class="parts">${GROUPS.map(g=>{const r=c.res[g.k],f=r.filter(v=>v==='f').length,p=r.filter(v=>v==='p').length,n=r.filter(v=>v==='n').length;
   return `<a href="#report-${c.id}" data-tab="${g.k}"><span><b>${L(g.n)}</b><small>${L(g.ex)}</small></span><em${f?' class="w"':''}>${f?nN(f):`${p}/${r.length-n} ${x('ناجحة','passed')}`}</em>${ic('chev','flip')}</a>`}).join('')}</div></section>`;
  const pNotes=`<section class="panel" id="p-notes"><div class="panel-h"><h2>${x('الملاحظات وتكلفة إصلاحها','Notes and repair cost')}</h2></div>${c.issues.length?`<ul class="fails">${c.issues.map(s=>`<li><b>${item(s.g,s.i).n}</b><small>${L(GROUPS.find(g=>g.k===s.g).n)}</small><em>${sar(s.cost)}</em></li>`).join('')}</ul>
- <div class="tot"><div><span>${x('إجمالي الإصلاح التقديري','Estimated repair total')}</span><b>${sar(c.fix)}</b></div><div><span>${x('المزايدة الحالية + الإصلاح','Current bid + repairs')}</span><b>${sar(c.bid+c.fix)}</b></div><div><span>${x('سعر «اشترِ الآن»','Buy-now price')}</span><b>${sar(c.buy)}</b></div></div>
- <p class="note">${x('التكاليف تقديرية وقد تختلف حسب الورشة','Costs are estimates and can vary by workshop')}</p>`:`<p class="pline" style="margin-top:0">${x('ما فيه ملاحظات: نجحت في كل النقاط المنطبقة عليها','No notes: it passed every point that applies')}</p>`}</section>`;
+ <div class="tot"><div><span>${x('مجموع تكلفة الإصلاح التقديرية','Estimated repair total')}</span><b>${sar(c.fix)}</b></div><div><span>${x('المزايدة الحالية + الإصلاح','Current bid + repairs')}</span><b>${sar(c.bid+c.fix)}</b></div><div><span>${x('سعر «اشترِ الآن»','Buy-now price')}</span><b>${sar(c.buy)}</b></div></div>
+ <p class="note">${x('التكاليف تقديرية وقد تختلف حسب الورشة','Costs are estimates and can vary by workshop')}</p>`:`<p class="pline" style="margin-top:0">${x('ما فيه ملاحظات: نجحت في كل النقاط اللي تنطبق عليها','No notes: it passed every point that applies')}</p>`}</section>`;
  const sp=[[x('الموديل','Model'),`${t} <span class="num">${c.year}</span>`],[x('الفئة','Trim'),esc(c.trim)],[x('المحرك','Engine'),`<span dir="ltr">${esc(c.engine)}</span>`],[x('القير','Gearbox'),esc(trA('gear',c.gear))],[x('الوقود','Fuel'),esc(trA('fuel',c.fuel))],[x('اللون','Colour'),esc(trA('color',c.color))],[x('الهيكل','Body'),esc(trA('body',c.body))],[x('الممشى','Mileage'),`${num(c.km)} ${x('كم','km')}`],[x('المدينة','City'),esc(trA('city',c.city))],[x('المصدر','Source'),x('أسطول تأجير','Rental fleet')]];
  const pSpecs=`<section class="panel" id="p-specs"><div class="panel-h"><h2>${x('المواصفات','Specifications')}</h2></div><dl class="spec">${sp.map(s=>`<div><dt>${s[0]}</dt><dd>${s[1]}</dd></div>`).join('')}</dl></section>`;
- const order=tr?[['p-score',x('الميزان','Score'),pScore],['p-notes',x('الملاحظات','Notes'),pNotes],['p-parts',x('أجزاء الفحص','Inspection parts'),pParts],['p-specs',x('المواصفات','Specifications'),pSpecs]]:[['p-score',x('الميزان','Score'),pScore],['p-parts',x('أجزاء الفحص','Inspection parts'),pParts],['p-specs',x('المواصفات','Specifications'),pSpecs],['p-notes',x('الملاحظات','Notes'),pNotes]];
+ const order=tr?[['p-score',x('الميزان','Score'),pScore],['p-notes',x('الملاحظات','Notes'),pNotes],['p-parts',x('بنود الفحص','Inspection parts'),pParts],['p-specs',x('المواصفات','Specifications'),pSpecs]]:[['p-score',x('الميزان','Score'),pScore],['p-parts',x('بنود الفحص','Inspection parts'),pParts],['p-specs',x('المواصفات','Specifications'),pSpecs],['p-notes',x('الملاحظات','Notes'),pNotes]];
  const sim=CARS.filter(o=>o.id!==c.id&&(o.body===c.body||o.make===c.make)).sort((a,b)=>Math.abs(a.bid-c.bid)-Math.abs(b.bid-c.bid)).slice(0,4);
  return `<div class="wrap"><div class="crumb"><a class="lnk" href="#home">${ic('back','flip')}${x('كل السيارات','All cars')}</a></div>
  <div class="cgrid"><div class="gcol"><div class="gal"><div class="gal-t" id="galt" tabindex="0" role="region" aria-label="${x('صور السيارة','Car photos')}">${[1,2,3,4].map(i=>`<img src="photos/${c.id}-${i}.webp" alt="${t} ${c.year}, ${x('صورة','photo')} ${i}"${i>1?' loading="lazy"':''}>`).join('')}</div>
@@ -1085,13 +1085,13 @@ function carPage(c){const tr=S.mode==='trade',t=esc(title(c));
  <div class="sscore">${scn(c.score,'m')}${tp(c.tier,1)}<a class="lnk" href="#report-${c.id}">${x('اعرض التقرير الكامل','See the full report')}${ic('chev','flip')}</a></div>
  ${condBox(c)}
  <div class="bidbox"><div><span class="pl">${x('المزايدة الحالية','Current bid')}</span><div class="price">${sar(c.bid)}</div></div>
- <div class="brow"><span>${x('ينتهي خلال','Ends in')}</span><b>${cd(c.end)}</b></div><div class="brow"><span>${x('سعر «اشترِ الآن»','Buy-now price')}</span><b>${sar(c.buy)}</b></div>
+ <div class="brow"><span>${x('ينتهي بعد','Ends in')}</span><b>${cd(c.end)}</b></div><div class="brow"><span>${x('سعر «اشترِ الآن»','Buy-now price')}</span><b>${sar(c.buy)}</b></div>
  <div class="bbtns"><button class="btn pri full" data-act="reg" data-a="bid" data-car="${c.id}">${x('زايد على السيارة','Place a bid')}</button><button class="btn full" data-act="reg" data-a="buy" data-car="${c.id}">${x('اشترِ الآن','Buy now')}</button></div>${honest(c)}${shareBtn(waCar(c),x('أرسلها لصديق على واتساب','Send it to a friend on WhatsApp'),'car')}</div></aside>
  <div class="bcol"><div class="ctabs"><div class="ctabs-i">${order.map(o=>`<button data-act="go" data-go="${o[0]}">${o[1]}</button>`).join('')}${sim.length?`<button data-act="go" data-go="sim">${x('سيارات مشابهة','Similar cars')}</button>`:''}</div></div>
  <div class="cbody">${order.map(o=>o[2]).join('')}</div></div></div>
  ${sim.length?`<section class="sim" id="sim"><h2>${x('سيارات مشابهة','Similar cars')}</h2><div class="grid">${sim.map(card).join('')}</div></section>`:''}</div>`}
-const hbar=()=>`<div class="bbar hb" id="hbar"><div><small>${x('المزادات تنطلق قريباً','Auctions are launching soon')}</small><div class="hb-t">${x('بدون أي دفع','No payment')}</div></div><button class="btn pri" data-act="reg" data-src="bar">${x('سجّل للمزايدة','Register to bid')}</button></div>`;
-const bbar=c=>`<div class="bbar hb" id="hbar"><div><small>${x('ينتهي خلال','Ends in')} ${cd(c.end)}</small><div class="price">${sar(c.bid)}</div></div><button class="btn pri" data-act="reg" data-a="bid" data-car="${c.id}">${x('زايد','Bid')}</button></div>`;
+const hbar=()=>`<div class="bbar hb" id="hbar"><div><small>${x('المزادات تنطلق قريباً','Auctions are launching soon')}</small><div class="hb-t">${x('بدون ما تدفع شي','No payment')}</div></div><button class="btn pri" data-act="reg" data-src="bar">${x('سجّل للمزايدة','Register to bid')}</button></div>`;
+const bbar=c=>`<div class="bbar hb" id="hbar"><div><small>${x('ينتهي بعد','Ends in')} ${cd(c.end)}</small><div class="price">${sar(c.bid)}</div></div><button class="btn pri" data-act="reg" data-a="bid" data-car="${c.id}">${x('زايد','Bid')}</button></div>`;
 
 /* ---------- report ---------- */
 function renderInsp(){const el=$('#inspb'),c=byId(S.route.id);if(!el||!c)return;
@@ -1117,11 +1117,11 @@ function scoring(){const ex=byId('toyota-land-cruiser-2023')||CARS[0],sm=CARS.fi
  const sl={m:x('نقيسها','We measure'),r:x('السجلات','Records'),s:x('الاستخدام','Usage')};
  const faq=[[x('وش الفرق بين الفئات الخمس؟','What separates the five tiers?'),x('الدرجة من 200. من 160 «ممتازة»، من 130 «مطمّنة»، من 100 «مجرّبة»، من 70 «على المكشوف»، وأقل من 70 «لصاحب الخبرة». كل فئة معها التقرير الكامل','The score out of 200. From 160 is Excellent, from 130 Very good, from 100 Good, from 70 Fair, and under 70 is For experts. Every tier comes with the full report')],
   [x('وش الفرق بين الـ160 نقطة والـ200 درجة؟','How do the 160 points relate to the 200?'),x('الـ160 نقطة هي فحصنا للسيارة اليوم، ووزنها 35 درجة من 200. باقي الدرجات من تاريخ السيارة: وين عاشت، صمودها بالحر، مشاويرها، مين ساقها، سجلّها وأصلها','The 160 points are our inspection of the car today, worth 35 of the 200. The rest comes from the car’s history: where it lived, heat and air-con, trips, who drove it, records and origin')],
-  [x('ليش درجة بعض السيارات محدودة؟','Why is the score limited on some cars?'),x('أربع حالات تحدّ الدرجة مهما كان الباقي. إذا انطبقت حالة منها، تنكتب في أعلى الميزان مع حدّها','Four cases limit the score, whatever the rest says. If one applies, it is stated at the top of the score with its limit')],
+  [x('ليش درجة بعض السيارات محدودة؟','Why is the score limited on some cars?'),x('أربع حالات تحدد سقف الدرجة مهما كانت باقي النتائج. إذا انطبقت وحدة منها، تنكتب أعلى الميزان مع سقفها','Four cases limit the score, whatever the rest says. If one applies, it is stated at the top of the score with its limit')],
   [x('وش يصير في النقطة اللي ما تنطبق على السيارة؟','What about a point that does not apply to a car?'),x('النقطة اللي ما تنطبق على السيارة تنكتب «لا تنطبق» وما تنحسب عليها','A point that does not apply to a car is marked not applicable and is not counted against it')],
   [x('أقدر أقرأ التقرير قبل ما أزايد؟','Can I read the report before I bid?'),x('إيه. تقرير كل سيارة مفتوح قبل ما تزايد، وفيه كل ملاحظة ومعها تكلفة إصلاح تقديرية','Yes. Every car’s report is open before you bid, with every note and an estimated repair cost')]];
  const pins=[[61,39],[22,47],[29,29],[34,64]];
- return `<section class="shero"><div class="wrap"><div><span class="eyebrow">${x('سياسة فحوصاتنا','Our inspection policy')}</span><h1>${x('ميزان فحص: درجة من 200 لكل سيارة','Mizan Fahs: a score out of 200 for every car')}</h1><p class="sub">${x('يحسب الحر والغبار والمشاوير والسجلات، مع فحصنا','It counts heat, dust, trips and records, plus our inspection')}</p>
+ return `<section class="shero"><div class="wrap"><div><span class="eyebrow">${x('سياسة فحوصاتنا','Our inspection policy')}</span><h1>${x('ميزان فحص: درجة من 200 لكل سيارة','Mizan Fahs: a score out of 200 for every car')}</h1><p class="sub">${x('يجمع فحصنا مع أثر الحر والغبار والمشاوير والسجلات','It counts heat, dust, trips and records, plus our inspection')}</p>
  <div class="ex"><small>${x('مثال','Example')}: ${esc(title(ex))} <span class="num">${ex.year}</span></small>${sHead(ex,'l')}</div>
  <div class="acts"><a class="btn pri" href="#home">${x('كل السيارات','All cars')}</a><a class="lnk" href="#report-${ex.id}">${x('اعرض التقرير الكامل','See the full report')}${ic('chev','flip')}</a></div></div>
  <img src="photos/${ex.id}-1.webp" alt="${esc(title(ex))} ${ex.year}"></div></section>
@@ -1130,8 +1130,8 @@ function scoring(){const ex=byId('toyota-land-cruiser-2023')||CARS[0],sm=CARS.fi
  <section class="sec soft"><div class="wrap narrow"><h2>${x('وش يدخل في الميزان','What goes into the score')}</h2><p class="lead">${x('سبعة أقسام. افتح أي قسم وشوف بنوده','Seven groups. Open one to see what is in it')}</p>
  <div>${[...FAM].sort((a,b)=>b.x-a.x).map(f=>`<details class="acc"><summary><b>${L(f.n)}</b><em><span class="num">${f.x}</span> ${x('درجة','points')}</em>${down}<small>${L(f.d)}</small><span class="wb"><i style="width:${Math.round(f.x/35*100)}%"></i></span></summary><ul class="sub">${f.f.map(r=>`<li><p>${x(r[0],r[1])}</p><span>${sl[r[3][0]]}</span><b>${r[2]}</b></li>`).join('')}</ul></details>`).join('')}</div>
  <div class="mt"><h3 class="h3s">${x('200 درجة في سبعة أقسام','200 points in seven groups')}</h3><div class="src-b" aria-hidden="true">${['m','r','s'].map(k=>`<i class="${k}" style="flex:${src[k]}"></i>`).join('')}</div>
- <div class="src-l"><div class="m"><b>${src.m}</b><span>${x('نقيسها نحن','We measure')}</span></div><div class="r"><b>${src.r}</b><span>${x('من السجلات','From records')}</span></div><div class="s"><b>${src.s}</b><span>${x('من تاريخ استخدام السيارة','From how the car was used')}</span></div></div></div></div></section>
- <section class="sec"><div class="wrap narrow"><h2>${x('أربع حالات تحدّ الدرجة مهما كان الباقي','Four cases limit the score, whatever the rest says')}</h2>
+ <div class="src-l"><div class="m"><b>${src.m}</b><span>${x('نقيسها بنفسنا','We measure')}</span></div><div class="r"><b>${src.r}</b><span>${x('من السجلات','From records')}</span></div><div class="s"><b>${src.s}</b><span>${x('من تاريخ استخدام السيارة','From how the car was used')}</span></div></div></div></div></section>
+ <section class="sec"><div class="wrap narrow"><h2>${x('أربع حالات تحدد سقف الدرجة مهما كانت باقي النتائج','Four cases limit the score, whatever the rest says')}</h2>
  <ul class="caps">${Object.keys(CAP).map(k=>`<li><b>${L(CAP[k].n)}</b><span>${x('الدرجة ما تتعدى','The score stops at')} <span class="num">${CAP[k].v}</span></span></li>`).join('')}</ul></div></section>
  <section class="sec soft"><div class="wrap"><h2>${x('فحصنا اليوم: 160 نقطة، وزنها 35 درجة من 200','Our inspection: 160 points, worth 35 of the 200')}</h2>
  <div class="pin-w"><div class="pin-p"><img src="photos/toyota-camry-2024-3.webp" alt="" loading="lazy">${pins.map((p,i)=>`<span class="pin" style="left:${p[0]}%;top:${p[1]}%" aria-hidden="true">${i+1}</span>`).join('')}</div>
@@ -1175,7 +1175,7 @@ function sell(){const me=getMe()||{};
  <div class="f2"><div class="fld"><label for="s-n">${x('عدد السيارات','Number of cars')}</label><select class="inp" id="s-n"><option value="">${x('اختر','Choose')}</option>${['1-10','11-50','51-200','200+'].map(v=>`<option>${v}</option>`).join('')}</select></div>
  <div class="fld"><label for="s-city">${x('المدينة','City')}</label>${citySel('s-city','')}</div></div>
  <div id="s-msg"></div><button class="btn pri full" type="submit">${x('سجّل أسطولك','Register your fleet')}</button>
- <p class="fine">${x('سجّل ونتواصل معك قبل الافتتاح','Register and we will contact you before launch')}</p></form></div></div>`}
+ <p class="fine">${x('سجّل ونتواصل معك قبل ما تفتح المزادات','Register and we will contact you before launch')}</p></form></div></div>`}
 
 /* ---------- sheets ---------- */
 let lastFocus=null,sheetK='';
@@ -1185,7 +1185,7 @@ function openSheet(k,t,body,foot){const s=SH();if(s.hidden)lastFocus=document.ac
  s.hidden=false;document.body.classList.add('lock');const b=s.querySelector('.sheet-x');if(b)b.focus()}
 function closeSheet(quiet){const s=SH();if(s.hidden)return;s.hidden=true;s.innerHTML='';sheetK='';document.body.classList.remove('lock');
  if(!quiet&&lastFocus&&document.contains(lastFocus))try{lastFocus.focus()}catch(e){}lastFocus=null}
-const modeOpts=()=>`<div class="fld"><label>${x('أتصفح كـ','I am browsing as')}</label><div class="opts">${[['drive',x('مشتري لنفسي','A buyer')],['trade',x('تاجر أو ورشة','A trader or workshop')]].map(m=>`<label><input type="radio" name="mode" value="${m[0]}"${S.mode===m[0]?' checked':''}><span>${m[1]}</span></label>`).join('')}</div></div>`;
+const modeOpts=()=>`<div class="fld"><label>${x('أنا','I am browsing as')}</label><div class="opts">${[['drive',x('مشتري لنفسي','A buyer')],['trade',x('تاجر أو ورشة','A trader or workshop')]].map(m=>`<label><input type="radio" name="mode" value="${m[0]}"${S.mode===m[0]?' checked':''}><span>${m[1]}</span></label>`).join('')}</div></div>`;
 const fsel=(k,l,o)=>`<div class="fld"><label for="f-${k}">${l}</label><select class="inp" id="f-${k}" data-f="${k}"><option value="">${x('الكل','All')}</option>${o.map(v=>`<option value="${esc(v[0])}"${String(S.f[k])===String(v[0])?' selected':''}>${v[1]}</option>`).join('')}</select></div>`;
 const showT=()=>`${x('اعرض','Show')} ${nf(filt().length)} ${x('سيارة','cars')}`;
 function openFilters(){const f=S.f;
@@ -1213,13 +1213,13 @@ function setMe(en){const me=getMe()||{};const cars=new Set(Array.isArray(me.cars
 function openReg(o){REG={a:(o&&o.a)||'register',car:(o&&o.car)||'',pain:(o&&o.pain)||'',src:(o&&o.src)||''};const me=getMe()||{},c=REG.car&&byId(REG.car),find=REG.a==='find';
  track('other','signup-open');if(c&&(REG.a==='bid'||REG.a==='buy'))track(REG.a,c.id);
  const body=`<form id="regf" novalidate>${c?`<div class="carl"><img src="photos/t-${c.id}.webp" alt=""><div><b>${esc(title(c))} <span class="num">${c.year}</span></b><span>${REG.a==='buy'?x('سعر «اشترِ الآن»','Buy-now price')+' '+sar(c.buy):x('المزايدة الحالية','Current bid')+' '+sar(c.bid)}</span></div></div>`:''}
- <div class="honest"><b>${x('المزادات تنطلق قريباً','Auctions are launching soon')}</b>${x('سجّل رقمك ونبلغك عند الافتتاح. بدون أي دفع','Leave your number and we will tell you when auctions open. No payment')}</div>
+ <div class="honest"><b>${x('المزادات تنطلق قريباً','Auctions are launching soon')}</b>${x('سجّل رقمك ونبلغك أول ما تفتح المزادات، بدون ما تدفع شي','Leave your number and we will tell you when auctions open. No payment')}</div>
  ${find?`<div class="fld"><label for="r-want">${x('وش السيارة اللي تدور عليها؟','Which car are you after?')}</label><textarea class="inp" id="r-want" rows="2" maxlength="200" placeholder="${x('مثال: كامري 2023، أقل من 80 ألف','Example: Camry 2023, under 80,000')}"></textarea></div>`:''}
  ${REG.pain?`<div class="picked">${x('اخترت:','You picked:')} <b>${esc(painL(REG.pain))}</b></div>`:''}<div class="fld"><label for="r-name">${x('الاسم','Name')}</label><input class="inp" id="r-name" autocomplete="name" maxlength="60" value="${esc(me.name||'')}"><span class="er">${x('اكتب اسمك','Enter your name')}</span></div>
  <div class="fld"><label for="r-ph">${x('رقم الجوال','Mobile number')}</label>${telF('r-ph',(me.phone||'').replace('+966',''))}<span class="er">${x('اكتب رقم جوال سعودي يبدأ بـ 5','Enter a Saudi mobile number starting with 5')}</span></div>
  <div id="r-msg" aria-live="polite"></div></form>`;
  openSheet('reg',find?x('نبّهني','Notify me'):x('سجّل للمزايدة','Register to bid'),body,`<button class="btn" data-act="close">${x('إلغاء','Cancel')}</button><button class="btn pri" type="submit" form="regf" id="r-go">${x('سجّلني','Register me')}</button>`)}
-async function trySave(en,btn){if(btn){btn.disabled=true;btn.dataset.l=btn.textContent;btn.textContent=x('جارٍ الحفظ…','Saving…')}
+async function trySave(en,btn){if(btn){btn.disabled=true;btn.dataset.l=btn.textContent;btn.textContent=x('جاري الحفظ…','Saving…')}
  try{await withTO(saveSignup(en),15000);LS.set('mf-signup-pending','');track('other','signup-saved');pixEv(en);return true}
  catch(e){LS.set('mf-signup-pending',JSON.stringify(en));track('other','signup-failed');return false}
  finally{if(btn&&document.contains(btn)){btn.disabled=false;btn.textContent=btn.dataset.l}}}
@@ -1230,7 +1230,7 @@ async function submitReg(){const nE=document.getElementById('r-name'),pE=documen
  if(await trySave(en,document.getElementById('r-go'))){setMe(en);regDone(en)}
  else{const m=document.getElementById('r-msg');if(m)m.innerHTML=warn('جرّب مرة ثانية بعد شوي','Please try again in a moment')}}
 function regDone(en){const me=getMe()||{};render();
- openSheet('reg',x('تم التسجيل','Registered'),`<div class="done"><h3>${ic('check')}${x('تم تسجيلك','You are registered')}</h3><p>${x('نبلغك على جوالك عند افتتاح المزادات','We will message your mobile when auctions open')}</p>${shareBtn(waSite(),x('تعرف أحد يدوّر سيارة؟ أرسل له الموقع','Know someone looking for a car? Send them the site'),'signup')}</div>
+ openSheet('reg',x('تم التسجيل','Registered'),`<div class="done"><h3>${ic('check')}${x('تم تسجيلك','You are registered')}</h3><p>${x('نبلغك على جوالك أول ما تفتح المزادات','We will message your mobile when auctions open')}</p>${shareBtn(waSite(),x('تعرف أحد يدوّر سيارة؟ أرسل له الموقع','Know someone looking for a car? Send them the site'),'signup')}</div>
  <form id="reg2" novalidate><div class="fld"><label for="r-city">${x('المدينة','City')} <small class="opt">${x('اختياري','Optional')}</small></label>${citySel('r-city',me.city||'')}</div>
  <div class="fld"><label>${x('أنا','I am')} <small class="opt">${x('اختياري','Optional')}</small></label><div class="opts">${[['buyer',x('مشتري لنفسي','A buyer')],['trader',x('تاجر أو ورشة','A trader or workshop')]].map(m=>`<label><input type="radio" name="role" value="${m[0]}"${me.role===m[0]?' checked':''}><span>${m[1]}</span></label>`).join('')}</div></div>
  <div class="fld"><label for="r-max">${x('أعلى مبلغ تفكر تدفعه','The most you would pay')} <small class="opt">${x('اختياري','Optional')}</small></label><input class="inp" id="r-max" inputmode="numeric" maxlength="9" placeholder="${x('ر.س','SAR')}"></div></form>`,
@@ -1244,7 +1244,7 @@ async function submitSell(f){const nE=document.getElementById('s-name'),pE=docum
  fldErr(nE,n.length<2);fldErr(pE,!ph);if(n.length<2){nE.focus();return}if(!ph){pE.focus();return}
  const en={name:n,phone:ph,city:document.getElementById('s-city').value,role:'seller',maxBid:'',carId:'',action:'sell',company:document.getElementById('s-co').value.trim().slice(0,80),cars:document.getElementById('s-n').value,mode:S.mode,lang:S.lang,ts:new Date().toISOString()};
  track('other','sell-submit');
- if(await trySave(en,f.querySelector('[type=submit]')))f.outerHTML=`<div class="formc"><div class="done"><h3>${ic('check')}${x('وصلنا طلبك','We have your details')}</h3><p>${x('نتواصل معك قبل الافتتاح','We will contact you before launch')}</p></div></div>`;
+ if(await trySave(en,f.querySelector('[type=submit]')))f.outerHTML=`<div class="formc"><div class="done"><h3>${ic('check')}${x('وصلنا طلبك','We have your details')}</h3><p>${x('نتواصل معك قبل ما تفتح المزادات','We will contact you before launch')}</p></div></div>`;
  else document.getElementById('s-msg').innerHTML=warn('جرّب مرة ثانية بعد شوي','Please try again in a moment')}
 
 /* ---------- gallery ---------- */
@@ -1260,7 +1260,7 @@ function render(){const r=S.route,c=r.id&&byId(r.id),d=document.documentElement;
  const body=r.k==='car'?carPage(c):r.k==='report'?report(c):r.k==='scoring'?scoring():r.k==='sell'?sell():r.k==='contact'?contact():home();
  document.getElementById('app').innerHTML=hdr()+`<main id="main" tabindex="-1">${body}</main>`+ftr()+(r.k==='car'?bbar(c):r.k==='home'&&!getMe()?hbar():'');
  document.body.classList.toggle('has-bbar',r.k==='car'||(r.k==='home'&&!getMe()));
- const pt=c?`${title(c)} ${c.year}`:r.k==='scoring'?x('ميزان فحص','Mizan Fahs'):r.k==='sell'?x('بِع أسطولك','Sell your fleet'):r.k==='contact'?x('تواصل معنا','Contact us'):x('مزاد سيارات التأجير السابقة','Ex-rental car auction');
+ const pt=c?`${title(c)} ${c.year}`:r.k==='scoring'?x('ميزان فحص','Mizan Fahs'):r.k==='sell'?x('بِع أسطولك','Sell your fleet'):r.k==='contact'?x('تواصل معنا','Contact us'):x('مزاد سيارات شركات التأجير','Ex-rental car auction');
  document.title=`${pt} · ${brand()}`;
  if(r.k==='home')renderRes();if(r.k==='report')renderInsp();watchHbar();
  if(r.k==='car'){const g=document.getElementById('galt');if(g)g.addEventListener('scroll',()=>requestAnimationFrame(galSync),{passive:true})}}
