@@ -1,0 +1,1 @@
+function t(e){return e.id.startsWith("seller-")?[e.image]:e.fleet?[1,2,3,4].map(r=>"/photos/"+e.id+"-"+r+".webp"):/^\/cars\/stock\d+\.webp$/.test(e.image)?["stock","rear","cabin"].map(r=>e.image.replace("stock",r)):[e.image]}export{t as g};
