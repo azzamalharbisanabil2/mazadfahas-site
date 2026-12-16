@@ -1,0 +1,3 @@
+reference,template,source,city,country,km,price,local,days,grade
+seoul-010,mf-2201,Example fleet,Seoul,South Korea,24400,245000,320000,36,A
+dubai-011,mf-2206,Example leasing,Dubai,UAE,13500,186000,225000,8,A+
