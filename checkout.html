@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>مزاد فحص</title>
+    <script>
+      var q = new URLSearchParams(location.search);
+      if (/^\/(car|report|studio|checkout|inspection)\//.test(location.pathname)) q.set("gone", "1");
+      q = q.toString();
+      location.replace("/" + (q ? "?" + q : ""));
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=/" /></noscript>
+  </head>
+  <body><p><a href="/">تصفّح السيارات</a></p></body>
+</html>
